@@ -1,0 +1,53 @@
+Cidade_A,Cidade_B,Distancia_Km
+Aracaju,Maceio,271
+Aracaju,Salvador,323
+Belem,Sao Luis,576
+Belo Horizonte,Salvador,1429
+Belo Horizonte,Goiania,887
+Belo Horizonte,Brasilia,740
+Boa Vista,Belem,2805
+Brasilia,Goiania,207
+Campo Grande,Cuiaba,703
+Campo Grande,Belo Horizonte,1262
+Campo Grande,Goiania,839
+Cuiaba,Goiania,887
+Cuiaba,Manaus,2349
+Cuiaba,Porto Velho,1461
+Cuiaba,Belem,2629
+Cuiaba,Palmas,1487
+Curitiba,Sao Paulo,416
+Curitiba,Campo Grande,976
+Florianopolis,Curitiba,307
+Fortaleza,Natal,524
+Fortaleza,Recife,777
+Goiania,Palmas,824
+Goiania,Salvador,1646
+Joao Pessoa,Fortaleza,673
+Joao Pessoa,Natal,181
+Macapa,Belem,527
+Maceio,Recife,257
+Maceio,Salvador,579
+Manaus,Boa Vista,747
+Manaus,Belem,3048
+Manaus,Porto Velho,889
+Natal,Fortaleza,524
+Palmas,Belem,1207
+Palmas,Sao Luis,1250
+Palmas,Teresina,1107
+Palmas,Salvador,1475
+Porto Alegre,Florianopolis,463
+Porto Velho,Rio Branco,509
+Recife,Joao Pessoa,116
+Recife,Teresina,1127
+Rio Branco,Manaus,1395
+Rio de Janeiro,Sao Paulo,435
+Rio de Janeiro,Vitoria,517
+Rio de Janeiro,Belo Horizonte,442
+Salvador,Recife,806
+Salvador,Teresina,1153
+Salvador,Vitoria,1179
+Sao Luis,Teresina,436
+Sao Paulo,Campo Grande,981
+Sao Paulo,Belo Horizonte,592
+Teresina,Fortaleza,603
+Vitoria,Belo Horizonte,514
